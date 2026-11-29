@@ -437318,5 +437318,85 @@
         "published": "Fri, 27 Nov 2026 11:00:00 GMT",
         "source": "YourStory RSS Feed",
         "summary": "Explore five important lessons from Matthew Walker\u2019s Why We Sleep on memory, health, dreams and the importance of getting enough rest."
+    },
+    {
+        "id": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+        "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+        "link": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+        "published": "Sun, 29 Nov 2026 11:00:00 +0000",
+        "source": "WIRED",
+        "summary": "Don\u2019t want some creep filming you with smart glasses? You\u2019re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs."
+    },
+    {
+        "id": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+        "title": "Setting Up Apple\u2019s New Parental Controls Was an Absolute Bloody Nightmare",
+        "link": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+        "published": "Sun, 29 Nov 2026 10:30:00 +0000",
+        "source": "WIRED",
+        "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It\u2019s been an ordeal."
+    },
+    {
+        "id": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
+        "title": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+        "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
+        "published": "Sun, 29 Nov 2026 10:04:17 +0000",
+        "source": "WIRED",
+        "summary": "These deals on WIRED\u2019s recommended laptops of the year have dropped to new low prices for Black Friday."
+    },
+    {
+        "id": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
+        "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
+        "link": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
+        "published": "Sun, 29 Nov 2026 10:00:00 +0000",
+        "source": "WIRED",
+        "summary": "A Nespresso under $100, $250 off a slim De\u2019Longhi, and more deals on machines we\u2019d make room for on our own counters."
+    },
+    {
+        "id": "https://arxiv.org/abs/2609.37693",
+        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "link": "https://arxiv.org/abs/2609.37693",
+        "published": "Sun, 29 Nov 2026 06:58:25 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50685643\">Comments</a>"
+    },
+    {
+        "id": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "published": "Sun, 29 Nov 2026 08:41:43 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50686093\">Comments</a>"
+    },
+    {
+        "id": "https://www.attentionshoppers.net/",
+        "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+        "link": "https://www.attentionshoppers.net/",
+        "published": "Sun, 29 Nov 2026 02:24:23 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50684400\">Comments</a>"
+    },
+    {
+        "id": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+        "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+        "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+        "published": "Tue, 24 Nov 2026 15:43:52 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50629853\">Comments</a>"
+    },
+    {
+        "id": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "published": "Sun, 29 Nov 2026 01:14:32 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50683972\">Comments</a>"
+    },
+    {
+        "id": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+        "title": "Flipkart\u2019s Losing Its Edge, And Walmart\u2019s Patience",
+        "link": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+        "published": "Sun, 29 Nov 2026 05:30:38 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Flipkart-Outline-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart&#8217;s headquarters in Bentonville in Arkansas for what should have been&#8230;"
     }
 ]
