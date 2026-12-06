@@ -441054,5 +441054,85 @@
         "published": "Sat, 05 Dec 2026 04:30:00 GMT",
         "source": "YourStory RSS Feed",
         "summary": "Explore why people are becoming more selective about their social circles, prioritising meaningful friendships, emotional support and mutual respect."
+    },
+    {
+        "id": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+        "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+        "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+        "published": "Sun, 06 Dec 2026 01:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected."
+    },
+    {
+        "id": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+        "title": "How long do solar batteries usually last?",
+        "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+        "published": "Sun, 06 Dec 2026 01:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement."
+    },
+    {
+        "id": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+        "title": "Common problems with Fitbit devices and how to fix them",
+        "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+        "published": "Sun, 06 Dec 2026 00:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good."
+    },
+    {
+        "id": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+        "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+        "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+        "published": "Sun, 06 Dec 2026 00:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola."
+    },
+    {
+        "id": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+        "title": "10 fun tiny gadgets you've probably never heard of",
+        "link": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+        "published": "Sun, 06 Dec 2026 00:15:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages."
+    },
+    {
+        "id": "https://owlsintowels.org/",
+        "title": "Owls in Towels",
+        "link": "https://owlsintowels.org/",
+        "published": "Fri, 04 Dec 2026 14:55:21 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50761662\">Comments</a>"
+    },
+    {
+        "id": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "title": "The bitter lesson for agent memory",
+        "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "published": "Sun, 06 Dec 2026 00:06:28 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50779419\">Comments</a>"
+    },
+    {
+        "id": "https://viva.pressbooks.pub/openmusictheory/",
+        "title": "Open Music Theory",
+        "link": "https://viva.pressbooks.pub/openmusictheory/",
+        "published": "Sun, 06 Dec 2026 02:03:12 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50780145\">Comments</a>"
+    },
+    {
+        "id": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "published": "Sun, 06 Dec 2026 04:03:56 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50780836\">Comments</a>"
+    },
+    {
+        "id": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+        "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+        "link": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+        "published": "Sun, 06 Dec 2026 02:30:06 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Passing The Baton: Top Founder And CEO Exits In 2026\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1021\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Founder-CEO-Exits-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1361\" />A host of high-profile departures reshaped India\u2019s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns&#8230;"
     }
 ]
