@@ -444846,5 +444846,293 @@
         "published": "Fri, 11 Dec 2026 11:06:36 +0000",
         "source": "MEDIANAMA",
         "summary": "<p>Arattai has implemented SIM binding through an outgoing SMS verification process. Here's how the Zoho-owned messaging app checks registered SIM cards.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-arattai-implements-sim-binding-process/\">Watch: How Zoho&#8217;s Arattai has implemented DoT&#8217;s SIM binding mandate</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "title": "Can Rivian\u2019s adventurous spirit survive the robotaxi era?",
+        "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "published": "Sat, 12 Dec 2026 18:06:17 +0000",
+        "source": "TechCrunch",
+        "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here\u2019s how it could evolve."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+        "source": "TechCrunch",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+        "title": "The best apps for tracking your reading and discovering new books",
+        "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+        "published": "Sat, 12 Dec 2026 16:35:55 +0000",
+        "source": "TechCrunch",
+        "summary": "There are numerous apps on the market that promise to do just that, so we\u2019ve compiled a list of some of the best ones to help you pick the right one for you."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+        "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+        "published": "Sat, 12 Dec 2026 16:12:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed."
+    },
+    {
+        "id": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "published": "2026-12-12T12:24:57-05:00",
+        "source": "The Verge",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "title": "Ledger tells Taproot users to move funds",
+        "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "published": "2026-12-12T12:20:14-05:00",
+        "source": "The Verge",
+        "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "title": "Boys Noize on his tech obsessions and investing in yourself",
+        "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "published": "2026-12-12T11:00:00-05:00",
+        "source": "The Verge",
+        "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+        "title": "Why the SpaceX-Tesla merger fell apart",
+        "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+        "published": "2026-12-12T10:00:00-05:00",
+        "source": "The Verge",
+        "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal [&#8230;]"
+    },
+    {
+        "id": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+        "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "published": "Sat, 12 Dec 2026 13:00:00 +0000",
+        "source": "WIRED",
+        "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she\u2019s thinking about this moment of hacks, outages, and fear."
+    },
+    {
+        "id": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+        "title": "\u2018Zombie Planets\u2019 Appear to Harbor Life, but That May Be an Illusion",
+        "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+        "published": "Sat, 12 Dec 2026 12:00:00 +0000",
+        "source": "WIRED",
+        "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet\u2019s atmosphere can be deceiving."
+    },
+    {
+        "id": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+        "title": "The Arctic Gets a Failing Report Card for 2026",
+        "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+        "published": "Sat, 12 Dec 2026 11:30:00 +0000",
+        "source": "WIRED",
+        "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean\u00a0basin."
+    },
+    {
+        "id": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+        "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+        "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+        "published": "Sat, 12 Dec 2026 10:30:00 +0000",
+        "source": "WIRED",
+        "summary": "Cozy Earth\u2019s Cuddle Blanket has been in heavy rotation at my house for a year. It\u2019s still soft, and Cozy Earth\u2019s Black Friday sale is still going."
+    },
+    {
+        "id": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+        "title": "For sale: Custom space program, ready to launch",
+        "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+        "published": "Sat, 12 Dec 2026 12:11:14 +0000",
+        "source": "Ars Technica",
+        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?"
+    },
+    {
+        "id": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+        "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+        "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+        "published": "Sat, 12 Dec 2026 11:00:57 +0000",
+        "source": "Ars Technica",
+        "summary": "95,000 pages: A transcription odyssey."
+    },
+    {
+        "id": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+        "title": "What does the toggle switch do on your GPU?",
+        "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+        "published": "Sat, 12 Dec 2026 19:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it."
+    },
+    {
+        "id": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+        "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
+        "link": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+        "published": "Sat, 12 Dec 2026 18:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Before launching into your next workout, you may want to understand what your Apple Watch's Readiness Score is trying to tell you about your body."
+    },
+    {
+        "id": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+        "title": "The hard drive shortage has a material cause you might not have expected",
+        "link": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+        "published": "Sat, 12 Dec 2026 18:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Data centers are the driving force, but a helium shortage isn't exactly helping."
+    },
+    {
+        "id": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+        "title": "Should you disconnect portable solar panels from your power station overnight?",
+        "link": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+        "published": "Sat, 12 Dec 2026 18:15:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Putting your solar panels to bed is more trouble than it's worth."
+    },
+    {
+        "id": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+        "title": "People are buying fewer PCs, and AMD is actually happy about this",
+        "link": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+        "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly."
+    },
+    {
+        "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "title": "OpenAI proves the abc conjecture [pdf]",
+        "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "published": "Sat, 12 Dec 2026 18:11:14 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50867875\">Comments</a>"
+    },
+    {
+        "id": "https://github.com/McFredward/TableTop-Beamer",
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "link": "https://github.com/McFredward/TableTop-Beamer",
+        "published": "Sat, 12 Dec 2026 17:02:50 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50867196\">Comments</a>"
+    },
+    {
+        "id": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "published": "Sat, 12 Dec 2026 17:42:47 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50867581\">Comments</a>"
+    },
+    {
+        "id": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+        "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "published": "Sat, 12 Dec 2026 10:14:16 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50864336\">Comments</a>"
+    },
+    {
+        "id": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+        "title": "QEMU is wasting your time",
+        "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+        "published": "Sat, 12 Dec 2026 17:52:08 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50867684\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services/articleshow/136676698.cms",
+        "title": "RadNet says cyber incidents may have exposed patient data, disrupted some services",
+        "link": "https://economictimes.indiatimes.com/tech/technology/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services/articleshow/136676698.cms",
+        "published": "Sat, 12 Dec 2026 14:29:54 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Medical imaging company RadNet said on Friday three recent cyber incidents may have exposed patient data and briefly disrupted some services at its digital health unit, DeepHealth, and certain imaging centers."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-report/articleshow/136675261.cms",
+        "title": "SoftBank sold data centre startup SkyVault over possible Alice Huang link: WSJ report",
+        "link": "https://economictimes.indiatimes.com/tech/technology/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-report/articleshow/136675261.cms",
+        "published": "Sat, 12 Dec 2026 13:04:27 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "SoftBank Group  bought and then quickly sold data-center company SkyVault after becoming concerned about potential connections to former Megaspeed executive Alice Huang, the Wall Street Journal reported on Friday, citing people familiar with the matter."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms",
+        "title": "Popular AI agent Instinct expands from iMessage to Android and own app",
+        "link": "https://economictimes.indiatimes.com/tech/startups/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app/articleshow/136674190.cms",
+        "published": "Sat, 12 Dec 2026 11:59:52 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The San Francisco-based startup, now with millions of active users, is expanding its reach to also work inside of third-party messaging apps like Signal and Telegram while staying free for its users, Instinct CEO Noah Shinn said in an interview. The entrepreneur said that the business has seen the cost of delivering its service drop dramatically as usage grows, and has begun kicking off revenue-share agreements with commerce partners that can operate inside of Instinct."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
+        "title": "OpenAI sets up first mainland China subsidiary",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
+        "published": "Sat, 12 Dec 2026 10:23:44 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "It has also enlisted Chinese electronics manufacturer Luxshare to assemble a pocket AI device and approached Goertek, another Chinese supplier to Apple, for components, according to tech-focused publication The Information, which cited people familiar with the matter."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms",
+        "title": "Anthropic to join \u200btech heavyweights in Nasdaq 100 on December 21",
+        "link": "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms",
+        "published": "Sat, 12 Dec 2026 09:59:54 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Alongside Anthropic, which has had a bumpy post-IPO ride, the four companies that will now be part of the Nasdaq 100 are General Motors, Hilton Worldwide, Kimberly-Clark and Medline."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+        "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+        "link": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+        "published": "Sat, 12 Dec 2026 05:30:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Founders can complete key incorporation steps through a conversation with RAY, from selecting a business structure to preparing documents for MCA filing\n\nFrom idea to incorporation: How Razorpay Rize is using AI to help founders get started\n\nOR \n\nRazorpay Rize launches AI-led company registration"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-11-2026",
+        "title": "Startup news and updates: daily roundup (December 11, 2026)",
+        "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-11-2026",
+        "published": "Fri, 11 Dec 2026 09:17:33 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Friday, December 11, 2026"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+        "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
+        "link": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+        "published": "Sat, 12 Dec 2026 13:07:13 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Gujarat\u2019s Seva First Startup Conclave 2026 recorded Rs 280 crore in investment commitments across 76 deals involving 73 startups. The event also saw Rs 87.32 crore in cheque distributions, with 64 winning innovations receiving prizes worth Rs 1 crore."
+    },
+    {
+        "id": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+        "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
+        "link": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+        "published": "Sat, 12 Dec 2026 16:57:42 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Enforce SIM Binding For New Accounts: Govt To Messaging Apps\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/sim-binding-featured.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+        "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+        "link": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+        "published": "Sat, 12 Dec 2026 15:22:32 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-12-ftr-100.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+        "title": "Marriott Invests \u20b950 Cr In OYO Parent PRISM\u2019s IPO",
+        "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+        "published": "Sat, 12 Dec 2026 13:57:43 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"OYO To Expand Its Company-Serviced Hotels To Drive Revenue\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/OYO-funding-featured.jpeg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />US-based hospitality giant Marriott International has invested about \u20b950 Cr in the \u20b93,350 Cr IPO of OYO parent PRISM, sources&#8230;"
     }
 ]
