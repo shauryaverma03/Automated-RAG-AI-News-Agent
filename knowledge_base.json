@@ -445134,5 +445134,133 @@
         "published": "Sat, 12 Dec 2026 13:57:43 +0000",
         "source": "Inc42 Media",
         "summary": "<img alt=\"OYO To Expand Its Company-Serviced Hotels To Drive Revenue\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/OYO-funding-featured.jpeg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />US-based hospitality giant Marriott International has invested about \u20b950 Cr in the \u20b93,350 Cr IPO of OYO parent PRISM, sources&#8230;"
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "title": "Brooklyn\u2019s Pioneer Works says it\u2019s \u2018deeply sorry\u2019 for hosting Palantir party",
+        "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "published": "Sat, 12 Dec 2026 22:10:44 +0000",
+        "source": "TechCrunch",
+        "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+        "source": "TechCrunch",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "published": "Sat, 12 Dec 2026 20:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
+    },
+    {
+        "id": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "published": "2026-12-12T14:13:02-05:00",
+        "source": "The Verge",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]"
+    },
+    {
+        "id": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+        "title": "The biggest issues with using OLED TVs as PC monitors",
+        "link": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+        "published": "Sun, 13 Dec 2026 01:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor."
+    },
+    {
+        "id": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+        "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+        "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+        "published": "Sun, 13 Dec 2026 00:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another."
+    },
+    {
+        "id": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+        "title": "How cold is too cold for lithium-ion batteries?",
+        "link": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+        "published": "Sun, 13 Dec 2026 00:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous."
+    },
+    {
+        "id": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+        "title": "8 iconic '90s and '00s phones every millennial remembers",
+        "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+        "published": "Sun, 13 Dec 2026 00:15:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs."
+    },
+    {
+        "id": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+        "title": "4 things you need to know before buying a drone",
+        "link": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+        "published": "Sun, 13 Dec 2026 00:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly."
+    },
+    {
+        "id": "https://safe-c-project.github.io/",
+        "title": "Memory safe C and C++, checked at compile time",
+        "link": "https://safe-c-project.github.io/",
+        "published": "Sun, 13 Dec 2026 05:21:47 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50873078\">Comments</a>"
+    },
+    {
+        "id": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "I found re-used images in Alzheimer's papers",
+        "link": "https://science.caseyhandmer.com/alzheimers/",
+        "published": "Sat, 12 Dec 2026 21:44:48 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50870018\">Comments</a>"
+    },
+    {
+        "id": "https://math.mit.edu/~drew/erh/",
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "link": "https://math.mit.edu/~drew/erh/",
+        "published": "Sat, 12 Dec 2026 22:48:46 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50870672\">Comments</a>"
+    },
+    {
+        "id": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "published": "Sun, 13 Dec 2026 04:34:55 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50872883\">Comments</a>"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
+        "title": "How Basil grew to Rs 80 Cr revenue building a kids\u2019 brand",
+        "link": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
+        "published": "Sun, 13 Dec 2026 02:15:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "In this episode of the Prime Venture Partners Podcast, Basil co-founders Harini Rajagopalan and Mahesh Muraleedharan chat with Brij Bhushan, Managing Partner at Prime Venture Partners, about their Rs 60-crore Series A funding, Rs 80 crore revenue run rate, and 5X growth in a year."
+    },
+    {
+        "id": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+        "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+        "link": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+        "published": "Sun, 13 Dec 2026 05:30:15 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Can FirstClub Beat The Quick Commerce Money Trap?\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Firstclub-Outline_ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Bigger isn\u2019t always better. The adage fits the current state of India\u2019s quick commerce industry, which has spent years chasing&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+        "title": "CBI Nabs Three Over \u20b926 Cr Hack At A Fintech Platform",
+        "link": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+        "published": "Sat, 12 Dec 2026 19:30:01 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"CBI Nabs Three Over \u20b926 Cr Hack At A Fintech Platform\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-31.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an \u201cAI-enabled cyberattack on&#8230;"
     }
 ]
