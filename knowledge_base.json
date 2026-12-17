@@ -447646,5 +447646,397 @@
         "published": "Thu, 17 Dec 2026 08:25:59 +0000",
         "source": "MEDIANAMA",
         "summary": "<p>Yatra Online plans to wind down its US-listed parent and certain subsidiaries, delist from Nasdaq and distribute the net cash proceeds to shareholders.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-yatra-online-delisting-nasdaq-ixigo/\">Yatra to delist from Nasdaq after ixigo acquisition</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+        "title": "Pool introduces \u2018Sign in with Photos\u2019 to give apps smarter access to your camera roll",
+        "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+        "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "The startup\u2019s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+        "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+        "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+        "published": "Thu, 17 Dec 2026 16:57:03 +0000",
+        "source": "TechCrunch",
+        "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+        "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+        "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+        "published": "Thu, 17 Dec 2026 16:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+        "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "published": "Thu, 17 Dec 2026 15:21:16 +0000",
+        "source": "TechCrunch",
+        "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+        "id": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+        "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+        "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+        "published": "2026-12-17T11:32:31-05:00",
+        "source": "The Verge",
+        "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we\u2019ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+        "title": "The Halide camera app is now faster at capturing photos",
+        "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+        "published": "2026-12-17T10:50:56-05:00",
+        "source": "The Verge",
+        "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+        "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+        "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+        "published": "2026-12-17T10:41:55-05:00",
+        "source": "The Verge",
+        "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+        "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "published": "2026-12-17T10:00:00-05:00",
+        "source": "The Verge",
+        "summary": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That\u2019s all [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+        "title": "GTA VI had the biggest game launch in US history",
+        "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+        "published": "2026-12-17T09:54:28-05:00",
+        "source": "The Verge",
+        "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already [&#8230;]"
+    },
+    {
+        "id": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+        "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+        "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+        "published": "Thu, 17 Dec 2026 13:10:27 +0000",
+        "source": "WIRED",
+        "summary": "The European Commission says the platform breached its Digital Services Act by neglecting  to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults."
+    },
+    {
+        "id": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+        "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+        "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+        "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+        "source": "WIRED",
+        "summary": "Now-patched vulnerabilities potentially exposed WeChat\u2019s Android users to a remote attack that new research ties to the spyware firm Candiru."
+    },
+    {
+        "id": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+        "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "published": "Thu, 17 Dec 2026 11:45:00 +0000",
+        "source": "WIRED",
+        "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it\u2014the other says it\u2019s not his problem that people don\u2019t fact-check."
+    },
+    {
+        "id": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+        "title": "A New \u2018Pristine Galaxy\u2019 Is Challenging Astronomers\u2019 Ideas About How Stars Form",
+        "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+        "published": "Thu, 17 Dec 2026 11:30:00 +0000",
+        "source": "WIRED",
+        "summary": "The galaxy\u2019s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms."
+    },
+    {
+        "id": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+        "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+        "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+        "published": "Thu, 17 Dec 2026 11:15:00 +0000",
+        "source": "WIRED",
+        "summary": "I\u2019ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up."
+    },
+    {
+        "id": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+        "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+        "published": "Thu, 17 Dec 2026 16:51:38 +0000",
+        "source": "Ars Technica",
+        "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny."
+    },
+    {
+        "id": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+        "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app",
+        "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+        "published": "Thu, 17 Dec 2026 14:10:45 +0000",
+        "source": "Ars Technica",
+        "summary": "Microsoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests."
+    },
+    {
+        "id": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "title": "Science Corp. is making a \"living\" brain implant",
+        "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "published": "Thu, 17 Dec 2026 13:00:01 +0000",
+        "source": "Ars Technica",
+        "summary": "Company is working on device to treat Parkinson\u2019s with living brain cells, electronic components."
+    },
+    {
+        "id": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+        "published": "Thu, 17 Dec 2026 12:15:24 +0000",
+        "source": "Ars Technica",
+        "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028."
+    },
+    {
+        "id": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "title": "Open models had a moment this year: Here's what you need to know about them.",
+        "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "published": "Thu, 17 Dec 2026 12:00:05 +0000",
+        "source": "Ars Technica",
+        "summary": "Experts explain why open models don\u2019t work quite like open source software."
+    },
+    {
+        "id": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+        "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+        "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+        "published": "Thu, 17 Dec 2026 16:37:24 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "These things are showing up just about everywhere."
+    },
+    {
+        "id": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+        "title": "Spotify will let you stream imported audio files on other devices",
+        "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+        "published": "Thu, 17 Dec 2026 16:14:32 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people."
+    },
+    {
+        "id": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
+        "title": "Meta Quest headsets are getting more 3D movies from Peacock",
+        "link": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
+        "published": "Thu, 17 Dec 2026 16:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest."
+    },
+    {
+        "id": "https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/",
+        "title": "LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you",
+        "link": "https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/",
+        "published": "Thu, 17 Dec 2026 16:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The platform is also revamping recommendations."
+    },
+    {
+        "id": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
+        "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
+        "link": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
+        "published": "Thu, 17 Dec 2026 15:52:20 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Because gamers really need AI tips on demand."
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+        "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "published": "Thu, 17 Dec 2026 13:10:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;"
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "title": "Why is the world so worried about China\u2019s control of rare earths?",
+        "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That\u2019s right, the international political order hinges in part on lanthanide metals\u2014did you have that on your 2026 bingo card? (Lanthanides&#8230;"
+    },
+    {
+        "id": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "title": "Bill C-22's passage is a generational mistake",
+        "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "published": "Thu, 17 Dec 2026 14:24:52 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>"
+    },
+    {
+        "id": "https://opencode.ai/changelog/v2.6.0",
+        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "link": "https://opencode.ai/changelog/v2.6.0",
+        "published": "Thu, 17 Dec 2026 15:01:06 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
+    },
+    {
+        "id": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "title": "Mistral 5 Flash and Nano",
+        "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "published": "Thu, 17 Dec 2026 16:05:10 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50937919\">Comments</a>"
+    },
+    {
+        "id": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+        "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+        "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+        "published": "Thu, 17 Dec 2026 15:52:14 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50937717\">Comments</a>"
+    },
+    {
+        "id": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+        "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "published": "Thu, 17 Dec 2026 14:22:02 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50936130\">Comments</a>"
+    },
+    {
+        "id": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+        "title": "The fastest way to delete Android apps you don\u2019t need \u2013 and why you must",
+        "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+        "published": "2026-12-17T16:29:12Z",
+        "source": "news \u2013 ZDNET",
+        "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I\u2019ll walk you through each method."
+    },
+    {
+        "id": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+        "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+        "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+        "published": "2026-12-17T16:00:00Z",
+        "source": "news \u2013 ZDNET",
+        "summary": "This upgrade sets the stage for Meta\u2019s VR Glasses launch next spring."
+    },
+    {
+        "id": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+        "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+        "link": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+        "published": "2026-12-17T13:57:54Z",
+        "source": "news \u2013 ZDNET",
+        "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers \u2013 no new hardware required."
+    },
+    {
+        "id": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
+        "title": "Oura\u2019s year-end report reveals the workout that dominated 2026",
+        "link": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
+        "published": "2026-12-17T13:00:00Z",
+        "source": "news \u2013 ZDNET",
+        "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+        "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+        "link": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+        "published": "Thu, 17 Dec 2026 21:22:57 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan/articleshow/136824812.cms",
+        "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+        "link": "https://economictimes.indiatimes.com/tech/technology/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan/articleshow/136824812.cms",
+        "published": "Thu, 17 Dec 2026 19:39:55 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The world's largest contract electronics manufacturer and a major maker of AI servers for Nvidia said it was cooperating fully with the investigation and had strengthened its internal management and security controls."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
+        "title": "82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hikes, Finds Dell-IDC Study",
+        "link": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
+        "published": "Thu, 17 Dec 2026 18:59:22 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "87% of organisations in India expect annual data growth of 10\u201330%, while 89% anticipate an increase in storage budgets over the next 12\u201324 months, even as efficiency is emerging as a key purchase consideration. 66% of the businesses are prioritising storage efficiency features. Read more!"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
+        "title": "Poland's Orlen hit by cyberattack, halts gas trading",
+        "link": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
+        "published": "Thu, 17 Dec 2026 18:48:47 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Poland has repeatedly accused Russia of waging a campaign of sabotage, cyberattacks and disinformation since Moscow's 2022 invasion of Ukraine. Russia has denied the accusations."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+        "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
+        "published": "Thu, 17 Dec 2026 16:50:28 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Tencent and Alibaba have both looked into using US data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centers can provide Chinese customers without US approval."
+    },
+    {
+        "id": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
+        "title": "Can Yatra Take ixigo The Extra Mile?",
+        "link": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
+        "published": "Thu, 17 Dec 2026 15:57:20 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"ixigo\u2019s Yatra Bet:\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ixigo-yatra-acquisition-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />ixigo has built its business around helping travellers book trains, buses, and flights. It now wants to sell more hotel&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/peak-xv-partners-offloads-honasa-consumers-shares-worth-%e2%82%b91636-cr/",
+        "title": "Peak XV Partners Offloads Honasa Consumers Shares Worth \u20b91,636 Cr",
+        "link": "https://inc42.com/buzz/peak-xv-partners-offloads-honasa-consumers-shares-worth-%e2%82%b91636-cr/",
+        "published": "Thu, 17 Dec 2026 14:42:49 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"honasa\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/01/honasa-ftr.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Honasa Consumer\u2019s early backer Peak XV Partners has sold about 3.2 Cr shares of the company via multiple bulk deals&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
+        "title": "Dream11 To Begin New Innings With AI Platform For Sports Fans",
+        "link": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
+        "published": "Thu, 17 Dec 2026 14:19:16 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Dream11 Enters WinZO &amp; MPL\u2019s Turf With Foray Into Casual Real Money Gaming\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/dream11-nclt-featured.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />In another attempt at revamping its business post regulatory crackdown on RMG, Harsh Jain has announced that Dream11 is now&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
+        "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
+        "link": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
+        "published": "Thu, 17 Dec 2026 13:38:49 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Shantanu Kapiva\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Untitled-Design-15.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1361\" />Bengaluru-based Kapiva\u2019s cofounder Shantanu is set to step down from his role at the Ayurveda-focused wellness startup to pursue a&#8230;"
+    },
+    {
+        "id": "https://inc42.com/features/beyond-solar-where-indias-cleantech-money-will-flow-in-2027/",
+        "title": "Beyond Solar: Where India\u2019s Cleantech Money Will Flow In 2027",
+        "link": "https://inc42.com/features/beyond-solar-where-indias-cleantech-money-will-flow-in-2027/",
+        "published": "Thu, 17 Dec 2026 13:30:59 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Beyond Solar: Where India\u2019s Cleantech Money Will Flow In 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Cleantech-Outlook_Ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The West Asia crisis this year laid bare the vulnerability of India\u2019s economy to geopolitical shocks, making energy security an&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
+        "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
+        "link": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
+        "published": "Thu, 17 Dec 2026 12:35:24 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Access the copy of the court order here: [PDF] Google said schools and parents could choose a version of Google&#8230;</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/\">Google to let schools and parents turn off AI in Search for children under proposed FTC settlement</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/",
+        "title": "Anna\u2019s Archive shuts down following suspected enforcement action",
+        "link": "https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/",
+        "published": "Thu, 17 Dec 2026 10:57:15 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Anna's Archive's possible shutdown comes amid multiple copyright lawsuits involving publishers, music labels and technology companies.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-annas-archive-servers-locked-out-enforcement-action/\">Anna\u2019s Archive shuts down following suspected enforcement action</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-tdsat-cable-tv-revenue-isp-licence-dot-interest/",
+        "title": "TDSAT excludes cable TV revenue from ISP licence fees, quashes DoT demands and orders refunds with 5% interest",
+        "link": "https://www.medianama.com/2026/12/223-tdsat-cable-tv-revenue-isp-licence-dot-interest/",
+        "published": "Thu, 17 Dec 2026 10:23:36 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>TDSAT has ruled that DoT cannot include cable TV revenue in ISPs\u2019 AGR calculations and directed it to refund excess licence fees with 5% annual interest or adjust them against outstanding dues.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-tdsat-cable-tv-revenue-isp-licence-dot-interest/\">TDSAT excludes cable TV revenue from ISP licence fees, quashes DoT demands and orders refunds with 5% interest</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
     }
 ]
