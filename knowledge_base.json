@@ -447326,5 +447326,141 @@
         "published": "Wed, 16 Dec 2026 18:55:20 +0000",
         "source": "Inc42 Media",
         "summary": "<img alt=\"Fibe Takes Its Unsecured Lending Bet To Dalal Street\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-1-1-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Fibe began in 2015 as EarlySalary, offering credit to young salaried professionals. Today, the company founded by Akshay Mehrotra and&#8230;"
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "title": "Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
+        "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "published": "Thu, 17 Dec 2026 01:25:21 +0000",
+        "source": "TechCrunch",
+        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+        "source": "TechCrunch",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+        "source": "TechCrunch",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices."
+    },
+    {
+        "id": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+        "title": "The Justice Department was targeted in an AI-powered cyberattack",
+        "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+        "published": "Thu, 17 Dec 2026 01:39:32 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'"
+    },
+    {
+        "id": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+        "title": "Muse can now create and edit longer videos",
+        "link": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+        "published": "Thu, 17 Dec 2026 00:09:42 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The AI agent's image generation tools have also gotten an upgrade."
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=50927980",
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "link": "https://news.ycombinator.com/item?id=50927980",
+        "published": "Wed, 16 Dec 2026 23:44:46 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>"
+    },
+    {
+        "id": "https://seclists.org/oss-sec/2026/q4/1214",
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "link": "https://seclists.org/oss-sec/2026/q4/1214",
+        "published": "Thu, 17 Dec 2026 00:04:32 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>"
+    },
+    {
+        "id": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "published": "Thu, 17 Dec 2026 01:12:08 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+        "title": "Anthropic halts work with AI data startup Mercor after cyberattack",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+        "published": "Thu, 17 Dec 2026 08:44:45 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wednesday, citing people familiar with the matter."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
+        "title": "Character.AI gets court approval to sell its business for $25 million",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
+        "published": "Thu, 17 Dec 2026 08:38:15 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "A US bankruptcy judge on Wednesday allowed Character.AI to sell its app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from the company's bankruptcy auction."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
+        "title": "TSMC confirms new $22.6 billion factory in Texas",
+        "link": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
+        "published": "Thu, 17 Dec 2026 08:14:18 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms",
+        "title": "US states sue AI companies to require safety measures before release of 'high-risk' models",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/articleshow/136807220.cms",
+        "published": "Thu, 17 Dec 2026 08:00:02 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico said in the lawsuit that they're not against AI but want to protect their states from the risks posed by the leading-edge artificial intelligence models under development."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms",
+        "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+        "link": "https://economictimes.indiatimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms",
+        "published": "Thu, 17 Dec 2026 07:56:41 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "US President Donald Trump said on Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/more-than-a-diagnosis-the-many-dimensions-of-vinayana-khurana",
+        "title": "More than a diagnosis: The many dimensions of Vinayana Khurana",
+        "link": "https://yourstory.com/2026/12/more-than-a-diagnosis-the-many-dimensions-of-vinayana-khurana",
+        "published": "Thu, 17 Dec 2026 03:30:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "An educator, writer, influencer, researcher, and disability activist, Vinayana Khurana believes people with disabilities deserve to be seen in all their complexity"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
+        "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+        "link": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
+        "published": "Wed, 16 Dec 2026 08:18:33 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Aktoria Robotics was founded in 2026\n\nAktoria will primarily use this funding to expand its operations in Noida, India and also for data collection on robot operations\n\nAktoria Robotics, the San Francisco based technology startup that supplies real-world training data to developers of robot founda"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
+        "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
+        "link": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
+        "published": "Thu, 17 Dec 2026 02:15:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Building customer loyalty is essential for long-term business viability. Loyalty should be viewed as an economic advantage rather than merely a measure of customer satisfaction."
+    },
+    {
+        "id": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/",
+        "title": "Rapido\u2019s Foodtech War, EV Market\u2019s Next Frontier & More",
+        "link": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/",
+        "published": "Thu, 17 Dec 2026 02:30:52 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Rapido\u2019s Foodtech War, EV Market\u2019s Next Frontier &amp; More\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-68.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Rapido&#8217;s 2026: Food, Fee &#38; Fight Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery&#8230;"
     }
 ]
