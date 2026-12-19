@@ -449462,5 +449462,125 @@
         "published": "Fri, 18 Dec 2026 11:54:37 GMT",
         "source": "YourStory RSS Feed",
         "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL)."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+        "title": "Cybersecurity leaders are not alright",
+        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+        "published": "Sat, 19 Dec 2026 02:45:00 +0000",
+        "source": "TechCrunch",
+        "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+        "title": "What Colossal didn\u2019t say about its dire wolves",
+        "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+        "published": "Sat, 19 Dec 2026 01:10:18 +0000",
+        "source": "TechCrunch",
+        "summary": "The dire wolf story is coming apart."
+    },
+    {
+        "id": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+        "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+        "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+        "published": "Sat, 19 Dec 2026 02:24:49 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps."
+    },
+    {
+        "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "title": "Expanding our safeguards on AI research",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50960304\">Comments</a>"
+    },
+    {
+        "id": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50960211\">Comments</a>"
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=50960937",
+        "title": "Ask HN: How can one help improve open models?",
+        "link": "https://news.ycombinator.com/item?id=50960937",
+        "published": "Sat, 19 Dec 2026 03:07:18 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50960937\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs/articleshow/136868895.cms",
+        "title": "US data center power capacity likely to rise by 28 GW in 2027: Goldman Sachs",
+        "link": "https://economictimes.indiatimes.com/tech/technology/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs/articleshow/136868895.cms",
+        "published": "Sat, 19 Dec 2026 10:14:59 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The analysis places total US data center power capacity at 92 GW by the end of 2027, up from an earlier 90 GW estimate. This represents a 44% increase from a year earlier. In 2028, current schedules point to 52 GW of additional annual capacity, assuming delays and cancellations follow past patterns."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms",
+        "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+        "link": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms",
+        "published": "Sat, 19 Dec 2026 09:00:22 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/136867818.cms",
+        "title": "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/136867818.cms",
+        "published": "Sat, 19 Dec 2026 08:57:19 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Democrats are preparing a wave of AI legislation that will be a sharp departure from the approach of the Republican-led Congress, which largely prioritized AI development over regulation and declined to enact restrictions on the technology."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+        "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+        "published": "Sat, 19 Dec 2026 08:49:18 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The findings point to what could be a growing problem in the industry. As autonomous agents take on more of the work of building AI, machines may end up making more of the key decisions about the technology."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/cow-group-govt-equity-infusion-spicejet",
+        "title": "Cow Group seeks Rs 3,000 Cr govt equity infusion to revive SpiceJet",
+        "link": "https://yourstory.com/2026/12/cow-group-govt-equity-infusion-spicejet",
+        "published": "Sat, 19 Dec 2026 05:51:57 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Cow Group seeks Rs 3,000 crore in government equity funding alongside its \u20ac3 billion plan to acquire and revive SpiceJet."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/deepwork-times-ai",
+        "title": "Why deep work is becoming more important in the age of AI",
+        "link": "https://yourstory.com/2026/12/deepwork-times-ai",
+        "published": "Sat, 19 Dec 2026 03:30:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Discover why deep work is becoming essential in the age of AI, from building critical thinking and creativity to improving focus & work quality."
+    },
+    {
+        "id": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+        "title": "From Skillmatics To Country Delight \u2014 Indian Startups Raised Over $253 Mn This Week",
+        "link": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+        "published": "Sat, 19 Dec 2026 03:30:39 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"From Skillmatics To Country Delight \u2014 Indian Startups Raised Over $253 Mn This Week\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-18-Ftr-100.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The world&#8217;s third largest startup ecosystem was brimming with activity in the third week of December. The week saw four&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+        "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+        "link": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+        "published": "Sat, 19 Dec 2026 02:13:10 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Semiconductor-Funding.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The IT ministry (MeitY) has issued guidelines for the design pillar of the second phase of the India Semiconductor Mission&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-12-december-18-december-2026/",
+        "title": "MediaNama This Week: Top 10 Stories (12 December \u2013 18 December 2026)",
+        "link": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-12-december-18-december-2026/",
+        "published": "Sat, 19 Dec 2026 03:30:08 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. Flipkart considers&#8230;</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-12-december-18-december-2026/\">MediaNama This Week: Top 10 Stories (12 December \u2013 18 December 2026)</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
     }
 ]
