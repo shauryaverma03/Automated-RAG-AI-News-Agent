@@ -450126,5 +450126,61 @@
         "published": "Fri, 18 Dec 2026 18:47:10 +0000",
         "source": "Hacker News",
         "summary": "<a href=\"https://news.ycombinator.com/item?id=50955613\">Comments</a>"
+    },
+    {
+        "id": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+        "title": "What does it mean when your Roku player has a red light?",
+        "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+        "published": "Sun, 20 Dec 2026 01:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Figure out how to get your streamer running like new."
+    },
+    {
+        "id": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+        "title": "These Chromebooks will stop getting updates in 2027",
+        "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+        "published": "Sun, 20 Dec 2026 00:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "You can keep using your Chromebook, but there are some things to consider as updates end."
+    },
+    {
+        "id": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+        "title": "9 things you should never do with lithium-ion batteries",
+        "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+        "published": "Sun, 20 Dec 2026 00:15:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly."
+    },
+    {
+        "id": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+        "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+        "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+        "published": "Sun, 20 Dec 2026 00:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Who's up for a good DIY project?"
+    },
+    {
+        "id": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+        "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+        "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+        "published": "Sat, 19 Dec 2026 23:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated."
+    },
+    {
+        "id": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "Don't pay Claude API rates",
+        "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "published": "Sat, 19 Dec 2026 22:47:07 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50971112\">Comments</a>"
+    },
+    {
+        "id": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+        "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For \u20b960 Cr",
+        "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+        "published": "Sat, 19 Dec 2026 23:31:07 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For \u20b9134 Cr\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-ftr-2-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Update &#124; December 20, 2026, 05:01 IST Weeks after PhysicsWallah&#8217;s (PW) board approved the acquisition of a stake in College&#8230;"
     }
 ]
