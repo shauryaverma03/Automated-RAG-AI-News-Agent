@@ -450502,5 +450502,125 @@
         "published": "2026-12-20T14:41:34Z",
         "source": "news \u2013 ZDNET",
         "summary": "This sleek fitness tracker is on sale for the first time for Amazon\u2019s Super Sunday sale."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+        "source": "TechCrunch",
+        "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "title": "US Senate passes new chip export controls",
+        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+        "source": "TechCrunch",
+        "summary": "The House could take up the bill on Monday."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+        "title": "The underrated pleasures of an internet radio",
+        "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+        "published": "Sun, 20 Dec 2026 18:34:00 +0000",
+        "source": "TechCrunch",
+        "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
+    },
+    {
+        "id": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+        "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+        "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+        "published": "Sun, 20 Dec 2026 21:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause."
+    },
+    {
+        "id": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+        "title": "Apple's iOS won't autocorrect certain words and phrases for you \u2014 here's why",
+        "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+        "published": "Sun, 20 Dec 2026 20:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far."
+    },
+    {
+        "id": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+        "title": "5 signs you need to replace your home security camera",
+        "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+        "published": "Sun, 20 Dec 2026 20:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system."
+    },
+    {
+        "id": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+        "title": "5 underrated Xbox Series X features you'll want to use",
+        "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+        "published": "Sun, 20 Dec 2026 19:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve."
+    },
+    {
+        "id": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+        "title": "3 cool AI features you can try on your Apple Watch",
+        "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+        "published": "Sun, 20 Dec 2026 19:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them."
+    },
+    {
+        "id": "https://github.com/deepseek-ai/3fs",
+        "title": "3FS: High Performance Distributed Filesystem",
+        "link": "https://github.com/deepseek-ai/3fs",
+        "published": "Sun, 20 Dec 2026 18:22:56 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50979897\">Comments</a>"
+    },
+    {
+        "id": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "published": "Sun, 20 Dec 2026 19:52:05 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50980867\">Comments</a>"
+    },
+    {
+        "id": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "title": "Mistral 5 Architecture Notes",
+        "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "published": "Fri, 18 Dec 2026 14:51:24 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50952276\">Comments</a>"
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=50977627",
+        "title": "Ask HN: What are your predictions for 2027?",
+        "link": "https://news.ycombinator.com/item?id=50977627",
+        "published": "Sun, 20 Dec 2026 15:06:01 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50977627\">Comments</a>"
+    },
+    {
+        "id": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "title": "A 17 year old macOS bug",
+        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "published": "Sun, 20 Dec 2026 18:11:16 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50979750\">Comments</a>"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+        "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
+        "link": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+        "published": "Sat, 19 Dec 2026 05:45:24 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Meta has started deactivating third-party AI assistance as part of its WhatsApp Business Solution terms from December 14 \u2013 two days before it rolled out AI personal assistant Muse on WhatsApp in India."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+        "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+        "link": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+        "published": "Sun, 20 Dec 2026 05:13:22 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Two major bank accounts have been defrauded. One belongs to the BCCI, from which Rs 3.5 crore was siphoned off, while the other is linked to the Maharashtra government's Chief Minister Gram Sadak Yojana, involving Rs 88 crore."
     }
 ]
