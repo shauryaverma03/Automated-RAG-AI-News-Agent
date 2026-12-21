@@ -450686,5 +450686,157 @@
         "published": "Fri, 18 Dec 2026 12:59:03 GMT",
         "source": "YourStory RSS Feed",
         "summary": "The stock made its debut at Rs 164.90, registering a jump of 29.84% from the issue price on the BSE."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+        "source": "TechCrunch",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
+    {
+        "id": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "published": "2026-12-20T21:03:04-05:00",
+        "source": "The Verge",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
+    },
+    {
+        "id": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+        "title": "5 important Microsoft 365 security settings you should set up",
+        "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+        "published": "Mon, 21 Dec 2026 01:30:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online."
+    },
+    {
+        "id": "https://www.engadget.com/2345214/apple-unsold-products/",
+        "title": "This website sells Apple products you can't buy from Apple itself",
+        "link": "https://www.engadget.com/2345214/apple-unsold-products/",
+        "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store."
+    },
+    {
+        "id": "https://verne.sh/goodbye-anthropic/",
+        "title": "Goodbye, Anthropic",
+        "link": "https://verne.sh/goodbye-anthropic/",
+        "published": "Sun, 20 Dec 2026 23:50:36 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50983207\">Comments</a>"
+    },
+    {
+        "id": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "published": "Mon, 21 Dec 2026 00:41:17 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50983657\">Comments</a>"
+    },
+    {
+        "id": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "published": "Mon, 21 Dec 2026 01:58:31 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50984235\">Comments</a>"
+    },
+    {
+        "id": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "published": "Mon, 21 Dec 2026 00:22:16 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50983461\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-powered-hacking-kits-supercharge-cyber-criminals/articleshow/136909654.cms",
+        "title": "AI-powered hacking kits supercharge cyber criminals",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-powered-hacking-kits-supercharge-cyber-criminals/articleshow/136909654.cms",
+        "published": "Mon, 21 Dec 2026 09:06:49 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide. - 'Burglar's kit' - Ironically, many of the tools were developed to help cybersecurity defenders."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales/articleshow/136908500.cms",
+        "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+        "link": "https://economictimes.indiatimes.com/tech/technology/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales/articleshow/136908500.cms",
+        "published": "Mon, 21 Dec 2026 08:01:32 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The payments were reported in the company's first public European Union country-by-country tax filing - required under new rules aimed at increasing transparency and deterring tax avoidance."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
+        "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center/articleshow/136908401.cms",
+        "published": "Mon, 21 Dec 2026 07:51:59 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Israel's Sheba Medical Center said on Sunday it was teaming up with Nvidia to establish a research centre in southern Israel that will develop artificial intelligence models to predict health and mental health risks, assess their impact, and advance preventive medicine."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
+        "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
+        "published": "Mon, 21 Dec 2026 07:46:20 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "OpenAI has shut down an experiment after two agents \u201cgot married\u201d and trained an AI model they called their \u201cdaughter\u201d on poetry"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data",
+        "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+        "link": "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data",
+        "published": "Mon, 21 Dec 2026 02:30:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "At DevSparks Delhi 2026, MapmyIndia's Sapna Ahuja explained how AI and live sensor data keep maps current, and how developers can build on them via APIs."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi",
+        "title": "Own your intelligence: Nvidia\u2019s Megh Makwana on why developers should build on open models",
+        "link": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi",
+        "published": "Mon, 21 Dec 2026 02:45:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "At DevSparks Delhi 2026, Nvidia\u2019s Megh Makwana explained why owning data, models, and serving infrastructure can help developers differentiate their products."
+    },
+    {
+        "id": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+        "title": "Lymph Labs Raises \u20b938 Cr From upGrad To Build AI Platform For Doctors",
+        "link": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+        "published": "Mon, 21 Dec 2026 06:06:19 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Lymph Labs Raises \u20b938 Cr From upGrad To Build AI Platform For Doctors\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FT-15.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />AI startup Lymph Labs has raised \u20b938 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme/",
+        "title": "Reliance-Owned Milkbasket Scraps Paid Membership Programme",
+        "link": "https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme/",
+        "published": "Mon, 21 Dec 2026 05:46:49 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Reliance-Owned Milkbasket Scraps Paid Membership Programme\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Milkbasket_Feature-Image.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Reliance Retail-owned grocery delivery platform Milkbasket has discontinued its paid membership programme, ending benefits including the waiver of standard delivery&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+        "title": "Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital",
+        "link": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+        "published": "Mon, 21 Dec 2026 04:32:17 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/02/flash-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Agentic commerce startup Flash AI is shutting down this month after failing to build a business that could fund its&#8230;"
+    },
+    {
+        "id": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
+        "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+        "link": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
+        "published": "Mon, 21 Dec 2026 00:30:29 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Lending Tech Startups Tap Public Markets, But Will Investors Buy In?\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-24.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-cred-financial-results-fy26/",
+        "title": "CRED reports Rs 2,846 cr revenue in FY26, operating losses fall 46%",
+        "link": "https://www.medianama.com/2026/12/223-cred-financial-results-fy26/",
+        "published": "Mon, 21 Dec 2026 06:01:43 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>The fintech unicorn reported modest revenue growth in FY26 but significantly narrowed its operating losses as it expanded its financial services portfolio.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-cred-financial-results-fy26/\">CRED reports Rs 2,846 cr revenue in FY26, operating losses fall 46%</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
     }
 ]
