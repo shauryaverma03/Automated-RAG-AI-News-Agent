@@ -452342,5 +452342,61 @@
         "published": "2026-12-22T21:38:31Z",
         "source": "news \u2013 ZDNET",
         "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile."
+    },
+    {
+        "id": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+        "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+        "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+        "published": "Wed, 23 Dec 2026 01:40:59 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "SpaceX says it's the first time an entire orbital launch system was recovered."
+    },
+    {
+        "id": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+        "title": "How to clear the cache on your Apple TV",
+        "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+        "published": "Wed, 23 Dec 2026 01:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly."
+    },
+    {
+        "id": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+        "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+        "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+        "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "AI Network Guard cuts apps off from the internet altogether."
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=51016411",
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "link": "https://news.ycombinator.com/item?id=51016411",
+        "published": "Wed, 23 Dec 2026 00:28:03 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51016411\">Comments</a>"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households",
+        "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
+        "link": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households",
+        "published": "Wed, 23 Dec 2026 04:35:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "India\u2019s homegrown personal AI agent, Littl, can now pay bills on users\u2019 behalf within the limits they set, using a Cashfree Wallet balance or UPI."
+    },
+    {
+        "id": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
+        "title": "Deeptech\u2019s Gravity Check, Traya Nets \u20b9500 Cr & More",
+        "link": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
+        "published": "Wed, 23 Dec 2026 02:30:45 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Deeptech\u2019s Gravity Check, Traya Nets \u20b9500 Cr &amp; More\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-72.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Indian Deeptech\u2019s Moment Of Truth\u00a0 After a breakout funding year, 2027 will likely see Indian deeptech ventures move out of&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+        "title": "Ice Cream Brand HOCCO Bags \u20b9460 Cr To Expand Pan-India",
+        "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+        "published": "Wed, 23 Dec 2026 00:30:28 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"hocco funding\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Hocco-Feature.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Ice cream business HOCCO has secured \u20b9460 Cr ($49.5 Mn) from global investment giant Sofina to expand its manufacturing capacity&#8230;"
     }
 ]
