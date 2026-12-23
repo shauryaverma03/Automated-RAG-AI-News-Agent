@@ -452630,5 +452630,333 @@
         "published": "Wed, 23 Dec 2026 06:14:44 +0000",
         "source": "MEDIANAMA",
         "summary": "<p>India\u2019s weather department faced repeated cyberattacks that disrupted online services. Here is a look at nine other recent cybersecurity incidents involving government agencies and financial institutions in India.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-indias-weather-department-cyberattacks/\">India\u2019s weather department hit by cyberattacks: A look at recent cybersecurity incidents in India</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "published": "Wed, 23 Dec 2026 18:12:10 +0000",
+        "source": "TechCrunch",
+        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "published": "Wed, 23 Dec 2026 16:43:29 +0000",
+        "source": "TechCrunch",
+        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+        "id": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+        "title": "Inside Lucid\u2019s factory, where luxury EVs and robotaxis are born side by side",
+        "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+        "published": "Wed, 23 Dec 2026 14:24:32 +0000",
+        "source": "TechCrunch",
+        "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro."
+    },
+    {
+        "id": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+        "title": "Samsung\u2019s new stove will watch your pot so it doesn\u2019t boil over",
+        "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+        "published": "2026-12-23T11:46:55-05:00",
+        "source": "The Verge",
+        "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "published": "2026-12-23T11:07:21-05:00",
+        "source": "The Verge",
+        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+        "title": "2026, shipped",
+        "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+        "published": "2026-12-23T11:00:00-05:00",
+        "source": "The Verge",
+        "summary": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+        "title": "Pikmin 4 is one of Nintendo\u2019s best Switch games, and it\u2019s $20 off today",
+        "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+        "published": "2026-12-23T10:15:42-05:00",
+        "source": "The Verge",
+        "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]"
+    },
+    {
+        "id": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "title": "Claude is refusing to do a ton of math now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "published": "2026-12-23T10:13:22-05:00",
+        "source": "The Verge",
+        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]"
+    },
+    {
+        "id": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+        "title": "Craighill\u2019s Swingtop Lighter Is Pure Mechanical Joy",
+        "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+        "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+        "source": "WIRED",
+        "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple."
+    },
+    {
+        "id": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "published": "Wed, 23 Dec 2026 18:30:32 +0000",
+        "source": "Ars Technica",
+        "summary": "Without good prompts, AI writes too many words too quickly."
+    },
+    {
+        "id": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "title": "Hundreds of papers include randomly generated data",
+        "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "published": "Wed, 23 Dec 2026 17:50:51 +0000",
+        "source": "Ars Technica",
+        "summary": "Only a subset of cases present the random data as genuine, though."
+    },
+    {
+        "id": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
+        "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "published": "Wed, 23 Dec 2026 17:22:03 +0000",
+        "source": "Ars Technica",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally."
+    },
+    {
+        "id": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+        "title": "Roku's home screen is recommending Fox apps following acquisition",
+        "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+        "published": "Wed, 23 Dec 2026 17:20:38 +0000",
+        "source": "Ars Technica",
+        "summary": "Users can opt out of recommendations."
+    },
+    {
+        "id": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "published": "Wed, 23 Dec 2026 16:01:07 +0000",
+        "source": "Ars Technica",
+        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+    },
+    {
+        "id": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+        "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+        "link": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+        "published": "Wed, 23 Dec 2026 18:20:02 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "It premieres January 14."
+    },
+    {
+        "id": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+        "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+        "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+        "published": "Wed, 23 Dec 2026 17:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K."
+    },
+    {
+        "id": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+        "title": "That AI wearable you don't like just got worse (again)",
+        "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+        "published": "Wed, 23 Dec 2026 16:14:04 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!"
+    },
+    {
+        "id": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+        "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+        "link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+        "published": "Wed, 23 Dec 2026 16:00:54 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Is a phone still a phone if it can't make calls?"
+    },
+    {
+        "id": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
+        "title": "Handy tech tips that will get you through TSA faster this holiday season",
+        "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
+        "published": "Wed, 23 Dec 2026 15:45:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds."
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "title": "The problem with crop-based jet fuel",
+        "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes?&#160; That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they\u2019re&#8230;"
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "title": "See the data behind our investigation of deaths at the border",
+        "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;"
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+        "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.&#160; Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;"
+    },
+    {
+        "id": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+        "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "published": "Wed, 23 Dec 2026 13:10:00 +0000",
+        "source": "MIT Technology Review",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;"
+    },
+    {
+        "id": "https://eieio.games/shellvetica/",
+        "title": "Shellvetica",
+        "link": "https://eieio.games/shellvetica/",
+        "published": "Wed, 23 Dec 2026 17:13:48 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51025885\">Comments</a>"
+    },
+    {
+        "id": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "published": "Wed, 23 Dec 2026 16:29:20 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51025260\">Comments</a>"
+    },
+    {
+        "id": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "published": "Wed, 23 Dec 2026 17:46:50 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51026332\">Comments</a>"
+    },
+    {
+        "id": "https://github.com/erfanzar/inferrex",
+        "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "link": "https://github.com/erfanzar/inferrex",
+        "published": "Wed, 23 Dec 2026 13:43:24 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51022963\">Comments</a>"
+    },
+    {
+        "id": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+        "title": "Whoop wants its AI agent to talk to your doctor \u2013 here\u2019s how",
+        "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+        "published": "2026-12-23T17:29:40Z",
+        "source": "news \u2013 ZDNET",
+        "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash/articleshow/136987150.cms",
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+        "link": "https://economictimes.indiatimes.com/tech/technology/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash/articleshow/136987150.cms",
+        "published": "Wed, 23 Dec 2026 19:53:06 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "For market leader Meta and rivals such as Rokid, RayNeo and HTC, whose efforts to make smart glasses a mass-market product face resistance from consumer groups, privacy watchdogs and governments, the stakes extend beyond Europe."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/social-media-platforms-have-obligation-to-stop-dissemination-of-false-news-govt-in-lok-sabha/articleshow/136986911.cms",
+        "title": "Social media platforms have obligation to stop dissemination of false news: Govt in Lok Sabha",
+        "link": "https://economictimes.indiatimes.com/tech/technology/social-media-platforms-have-obligation-to-stop-dissemination-of-false-news-govt-in-lok-sabha/articleshow/136986911.cms",
+        "published": "Wed, 23 Dec 2026 19:42:48 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Vaishnaw said the government notified the Information Technology (Intermediary Guidelines and Digital Media, Ethics Code) Rules, 2021 on February 25, 2021 under the IT Act, 2000 in order to put in place an institutional mechanism for publishers of news and current affairs on digital media."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/articleshow/136986822.cms",
+        "title": "AI copyright battles head into 2027 with key court rulings looming",
+        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/articleshow/136986822.cms",
+        "published": "Wed, 23 Dec 2026 19:39:37 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Billions of dollars potentially are at issue in dozens of lawsuits filed against tech companies by copyright holders who allege that the companies stole their works to train AI systems to respond to human prompts. The financial stakes were underscored when authors secured a $1.5 billion class action settlement with Anthropic that was approved in July in the largest known copyright payout in US history. Anthropic could have owed billions more in damages if it had lost at trial."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
+        "title": "Fewer focused bets, bigger cheques: How India's angel investing changed in 2026",
+        "link": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
+        "published": "Wed, 23 Dec 2026 12:08:53 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "LVX Co-founder and CEO Shanti Mohan examines how angel investors became more selective in 2026, with bigger cheques and a growing appetite for deeptech."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore",
+        "title": "From agent demos to production: Building with AWS Stands and AgentCore",
+        "link": "https://yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore",
+        "published": "Wed, 23 Dec 2026 13:46:31 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Chanpreet Singh of AWS broke down the making of a production-ready AI agent with Strands and AgentCore at DevSparks Delhi 2026."
+    },
+    {
+        "id": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+        "title": "Steadview Capital Sells BlueStone Shares Via \u20b9139 Cr Block Deal",
+        "link": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+        "published": "Wed, 23 Dec 2026 17:00:15 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Steadview Capital Sells BlueStone Shares Via \u20b9139 Cr Block Deal\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-33.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an&#8230;"
+    },
+    {
+        "id": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/",
+        "title": "Why Less Could Be More For Indian Ecommerce In 2027",
+        "link": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/",
+        "published": "Wed, 23 Dec 2026 16:08:24 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Why Less Could Be More For Indian Ecommerce In 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1021\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ecommerce-outlook-2027_-ftr0.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1361\" />Sometimes, the bigger a market gets, the narrower the opportunities. India\u2019s ecommerce industry, which is projected to grow from $165&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+        "title": "Ride Hailing Startup Shoffr Halts Services Amid \u201cPrecarious Financial Condition\u201d",
+        "link": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+        "published": "Wed, 23 Dec 2026 14:43:54 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Ride Hailing Startup Shoffr Halts Services Amid \u201cPrecarious Financial Condition\u201d\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/shoffr_ftr.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations.\u00a0&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+        "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+        "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+        "published": "Wed, 23 Dec 2026 12:54:13 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/Bounce-Infinty-ftr.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Electric two-wheeler startup Bounce has raised $27 Mn (around \u20b9243 Cr) in an equity funding round led by Belgium-based investment&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
+        "title": "After Record Funding, What\u2019s Next For Indian AI Startups In 2027?",
+        "link": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
+        "published": "Wed, 23 Dec 2026 12:41:41 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"After Record Funding, What\u2019s Next For Indian AI Startups In 2027?\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AI-Funding-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-zee-infringe-copyright-simba-madras-hc/",
+        "title": "Zee did not infringe copyright by streaming Simba, Madras HC rules, but the film\u2019s lender still ranks first",
+        "link": "https://www.medianama.com/2026/12/223-zee-infringe-copyright-simba-madras-hc/",
+        "published": "Wed, 23 Dec 2026 12:47:35 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>The court distinguished between copyright ownership and holding film rights as security for a loan, while upholding the financier\u2019s prior charge.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-zee-infringe-copyright-simba-madras-hc/\">Zee did not infringe copyright by streaming Simba, Madras HC rules, but the film&#8217;s lender still ranks first</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-airtel-virtual-iptv-without-set-top-box/",
+        "title": "Airtel launches virtual IPTV without a set-top box",
+        "link": "https://www.medianama.com/2026/12/223-airtel-virtual-iptv-without-set-top-box/",
+        "published": "Wed, 23 Dec 2026 12:24:20 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Customers need a compatible Android Smart TV connected to Airtel Wi-Fi to watch live channels and access streaming apps through the virtual IPTV service which will \"reduce hardware consumption and electronic waste\".</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-airtel-virtual-iptv-without-set-top-box/\">Airtel launches virtual IPTV without a set-top box</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-sebi-fractional-real-estate-trade-digital-tokens/",
+        "title": "SEBI warns investors of platforms offering fractional real estate trade through digital tokens",
+        "link": "https://www.medianama.com/2026/12/223-sebi-fractional-real-estate-trade-digital-tokens/",
+        "published": "Wed, 23 Dec 2026 11:48:04 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Warning about fractional home ownership through digital tokens, shares or units as offered by certain platforms, SEBI advised investors to take the regulated route and use Real Estate Investment Trusts (REITs) or SM-REITs. </p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-sebi-fractional-real-estate-trade-digital-tokens/\">SEBI warns investors of platforms offering fractional real estate trade through digital tokens</a> appeared first on <a href=\"https://www.medianama.com\">MEDIAN"
     }
 ]
