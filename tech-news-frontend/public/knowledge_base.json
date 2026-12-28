@@ -455030,5 +455030,173 @@
         "published": "Mon, 28 Dec 2026 00:46:43 +0000",
         "source": "Hacker News",
         "summary": "<a href=\"https://news.ycombinator.com/item?id=51079983\">Comments</a>"
+    },
+    {
+        "id": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+        "title": "The purpose of the four colored dots button on your Samsung remote",
+        "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+        "published": "Mon, 28 Dec 2026 02:15:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV."
+    },
+    {
+        "id": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "title": "Writing Leads to Thinking",
+        "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "published": "Mon, 28 Dec 2026 02:59:06 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51081074\">Comments</a>"
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=51083345",
+        "title": "I'm Exhausted",
+        "link": "https://news.ycombinator.com/item?id=51083345",
+        "published": "Mon, 28 Dec 2026 07:38:47 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51083345\">Comments</a>"
+    },
+    {
+        "id": "https://it.arizona.edu/incident",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "link": "https://it.arizona.edu/incident",
+        "published": "Mon, 28 Dec 2026 03:45:35 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51081476\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/for-indias-gccs-flexibility-is-the-new-differentiator/articleshow/137101380.cms",
+        "title": "For India's GCCs, flexibility is the new differentiator",
+        "link": "https://economictimes.indiatimes.com/tech/technology/for-indias-gccs-flexibility-is-the-new-differentiator/articleshow/137101380.cms",
+        "published": "Mon, 28 Dec 2026 13:16:22 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "India\u2019s GCCs are moving into more strategic roles, making flexible operating models essential. Embark supports that shift with consulting and implementation shaped around each centre\u2019s requirements, from initial assessments to practical roadmaps. Across eight service towers, it covers strategy, hiring, branding, workspaces, technology, finance, tax, compliance, and process operations. It also assists with AI centres of excellence and workforce planning, while a single lead coordinates delivery."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+        "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+        "link": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+        "published": "Mon, 28 Dec 2026 08:29:16 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The next-generation high-bandwidth memory (HBM) chips offer improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently."
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+        "title": "France's Mistral says security incident hit sandboxes",
+        "link": "https://economictimes.indiatimes.com/tech/technology/frances-mistral-says-security-incident-hit-sandboxes/articleshow/137094930.cms",
+        "published": "Mon, 28 Dec 2026 07:53:34 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The incident was contained in a few hours and the company took measures to secure and strengthen its platform, Mistral said in a statement. The incident affected a limited number of the so-called sandboxes, controlled environments where researchers stress-test new models, it said"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+        "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+        "link": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+        "published": "Mon, 28 Dec 2026 07:44:40 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "Google DeepMind, an AI lab under Google, also said in a blog post that it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited. It did not specify any action against users who violated this policy."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/how-fake-isi-helmets-are-undercutting-indias-organised-makers",
+        "title": "How fake helmets are undercutting India\u2019s organised makers",
+        "link": "https://yourstory.com/2026/12/how-fake-isi-helmets-are-undercutting-indias-organised-makers",
+        "published": "Mon, 28 Dec 2026 01:55:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "While uncertified helmets in India can cost as little as Rs 70 to manufacture, a basic certified helmet costs around Rs 547, according to industry estimates. Rising input costs, counterfeit ISI marks and compliance expenses are adding to the challenges facing organised manufacturers."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
+        "title": "AI has made building cheap. So why are startups still failing?",
+        "link": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
+        "published": "Mon, 28 Dec 2026 02:00:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "CB Insights looked at more than 400 venture-backed startups that shut down in 2023. Running out of cash was the most common final trigger, but it usually wasn\u2019t the root cause. More than 40% failed because they never found product-market fit, had bad unit economics, or got the timing wrong."
+    },
+    {
+        "id": "https://yourstory.com/2026/12/praneeksha-women-led-farmer-producer-company-chittoors-women-farmers-entrepreneurs",
+        "title": "\u2060Praneeksha: The women-led farmer producer company turning Chittoor's women farmers into entrepreneurs",
+        "link": "https://yourstory.com/2026/12/praneeksha-women-led-farmer-producer-company-chittoors-women-farmers-entrepreneurs",
+        "published": "Mon, 28 Dec 2026 08:49:16 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "Through Praneeksha, a women-led farmer producer company supported by Bayer, women in Chittoor are exploring new enterprises, accessing markets, and finding ways to earn from their skills"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
+        "title": "Folk music as festival hero: how the Jaigarh Heritage Festival celebrates culture and community",
+        "link": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
+        "published": "Mon, 28 Dec 2026 05:38:08 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "In this photo essay series, we feature more highlights from the Jaigarh Heritage Festival in Jaipur, along with curator and artist insights."
+    },
+    {
+        "id": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+        "title": "Eternal Crosses \u20b9500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+        "link": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+        "published": "Mon, 28 Dec 2026 07:06:08 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"628\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-eternal.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1200\" />Zomato parent Eternal recorded over \u20b9500 Cr in combined net order value (NOV) across Blinkit, Zomato, and District on Christmas,&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+        "link": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "published": "Mon, 28 Dec 2026 06:02:48 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ashwini-Vaishnaw-Web-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1327\" />The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+        "link": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "published": "Mon, 28 Dec 2026 05:40:35 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"India Steps Up Cyber Monitoring After Pak Group\u2019s Hacking Claims\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/India-cyberattack-featured.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+        "title": "The Profit Report Card, India\u2019s AI Epicentre & More\u2026",
+        "link": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+        "published": "Mon, 28 Dec 2026 02:30:33 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"The Profit Report Card, India\u2019s AI Epicentre &amp; More...\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-75.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Indian Startups\u2019 Profitability Check For years, Paytm and Meesho symbolised India\u2019s cash-burning startup era. In 2026, both flipped the script&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright/",
+        "title": "MeitY\u2019s AI Consultation Paper on personal data, consent, and copyright",
+        "link": "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright/",
+        "published": "Mon, 28 Dec 2026 08:19:40 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>India's proposed AI framework explores data safeguards without settling the conflict between AI training and individual privacy rights.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright/\">MeitY\u2019s AI Consultation Paper on personal data, consent, and copyright</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/",
+        "title": "Now, Jio Payments Bank loses Rs 3.6 cr in cyberattack",
+        "link": "https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/",
+        "published": "Mon, 28 Dec 2026 07:40:03 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Hackers stole Rs 3.63 crore from Jio Payments Bank by breaching a third-party service provider\u2019s system. The incident highlights growing cybersecurity risks in India\u2019s banking and fintech sector.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/\">Now, Jio Payments Bank loses Rs 3.6 cr in cyberattack</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-fastag-transactions-november-2026/",
+        "title": "FASTag transaction value falls 5.1% in November 2026 despite rise in volume",
+        "link": "https://www.medianama.com/2026/12/223-fastag-transactions-november-2026/",
+        "published": "Mon, 28 Dec 2026 07:12:54 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>FASTag transaction value fell 5.1% in November despite a marginal increase in transaction volume.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-fastag-transactions-november-2026/\">FASTag transaction value falls 5.1% in November 2026 despite rise in volume</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/",
+        "title": "Who is liable for harms caused by AI agents? Here\u2019s what India\u2019s AI consultation paper says",
+        "link": "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/",
+        "published": "Mon, 28 Dec 2026 07:06:40 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Should users, deployers or regulated entities bear the losses caused by autonomous AI agents? India's AI consultation brings these unresolved questions into focus.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/\">Who is liable for harms caused by AI agents? Here&#8217;s what India&#8217;s AI consultation paper says</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers/",
+        "title": "Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers",
+        "link": "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers/",
+        "published": "Mon, 28 Dec 2026 06:10:24 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Rajasthan took over 100 government websites offline after a suspected ransomware attack. The shutdown halted property registrations and disrupted cooperative banking services for 30 lakh farmers.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers/\">Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
     }
 ]
