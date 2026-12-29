@@ -455718,5 +455718,165 @@
         "published": "Tue, 29 Dec 2026 02:05:00 GMT",
         "source": "YourStory RSS Feed",
         "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore."
+    },
+    {
+        "id": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+        "title": "The Worst Hacks of 2026",
+        "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+        "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "source": "WIRED",
+        "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year."
+    },
+    {
+        "id": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+        "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+        "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+        "published": "Tue, 29 Dec 2026 10:06:37 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Google is responding to the government's warnings around AI and cybersecurity."
+    },
+    {
+        "id": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+        "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+        "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+        "published": "Tue, 29 Dec 2026 02:51:38 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips."
+    },
+    {
+        "id": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "title": "Removing a fraud prevention test from Claude",
+        "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "published": "Tue, 29 Dec 2026 01:18:53 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51097445\">Comments</a>"
+    },
+    {
+        "id": "https://openuncensored.com",
+        "title": "OpenRouter for Uncensored Models",
+        "link": "https://openuncensored.com",
+        "published": "Tue, 29 Dec 2026 01:30:04 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51097527\">Comments</a>"
+    },
+    {
+        "id": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "title": "The Mind of a DeepSeek Engineer",
+        "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "published": "Mon, 28 Dec 2026 19:51:59 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51093131\">Comments</a>"
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/why-smartphones-got-more-expensive-in-2026-will-prices-rise-further-in-2027-et-techpulse/videoshow/137130396.cms",
+        "title": "Why smartphones got more expensive in 2026: Will prices rise further in 2027? | ET TechPulse",
+        "link": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/why-smartphones-got-more-expensive-in-2026-will-prices-rise-further-in-2027-et-techpulse/videoshow/137130396.cms",
+        "published": "Tue, 29 Dec 2026 12:05:01 +0530",
+        "source": "Tech-Economic Times",
+        "summary": ""
+    },
+    {
+        "id": "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
+        "title": "What to know about how new US chip export curbs would impact China and the world",
+        "link": "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
+        "published": "Tue, 29 Dec 2026 08:10:17 +0530",
+        "source": "Tech-Economic Times",
+        "summary": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though US President Donald Trump did not sign the legislation. They introduce tracking mechanisms for advanced chips and toughen limits on exports of chipmaking equipment and services to China. The measures cover US chipmakers as well as leading advanced chipmaking machine maker ASML in the Netherlands, and major suppliers of artificial intelligence hardware in South Korea and Japan"
+    },
+    {
+        "id": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+        "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+        "link": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+        "published": "Tue, 29 Dec 2026 05:30:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired\n\n \n\n\n\nSeventeen-year-old Mumbai-based innovator Ali Khorakiwala has developed AI-powered smart glasses designed to help visually impaired individuals perform everyday activities with gr"
+    },
+    {
+        "id": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+        "title": "\u2018We are the ninjas\u2019: AWS\u2019 Asa Kalavade on why FDE is the hottest job in AI",
+        "link": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+        "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+        "source": "YourStory RSS Feed",
+        "summary": "AWS\u2019 Asa Kalavade discusses India\u2019s potential as a global FDE hub, and how the company is tackling enterprise AI\u2019s \u201clast mile\u201d gap through 45-day sprints."
+    },
+    {
+        "id": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+        "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+        "link": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+        "published": "Tue, 29 Dec 2026 07:18:35 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Fareye\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2023/03/fareye-FY22-featured-.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Noida-based logistics SaaS startup FarEye has filed its draft red herring prospectus (DRHP) with the SEBI for an IPO comprising&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+        "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+        "link": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+        "published": "Tue, 29 Dec 2026 06:54:14 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"L&amp;T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/02/LT-AI-ft.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Larsen &#38; Toubro (L&#38;T) plans to establish a gigawatt-scale AI computing facility in India through its NVIDIA-backed subsidiary LTN Compute,&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+        "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+        "link": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+        "published": "Tue, 29 Dec 2026 06:30:11 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Ola Electric Rights Issue: Motilal Oswal, Calliope Apply For 2.39 Cr Shares\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/Ola-electric-ftr-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Shares of electric two-wheeler maker Ola Electric rose as much as 8.28% today after the NSE selected it for inclusion&#8230;"
+    },
+    {
+        "id": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/",
+        "title": "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firms",
+        "link": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/",
+        "published": "Tue, 29 Dec 2026 05:38:47 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"Cyberattack\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Cyberattack-ft.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Naukri parent Info Edge disclosed cybersecurity incidents at its matrimonial platform Jeevansathi and HR tech subsidiary Zwayam Digital, adding to&#8230;"
+    },
+    {
+        "id": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+        "title": "Perfios Aims Big AI Win With Small Models",
+        "link": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+        "published": "Tue, 29 Dec 2026 05:30:30 +0000",
+        "source": "Inc42 Media",
+        "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Perfios-AI-Strategy-Feature.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan&#8230;"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams/",
+        "title": "Verify users, act on misleading names: What MeitY\u2019s online safety paper proposes against digital arrest scams",
+        "link": "https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams/",
+        "published": "Tue, 29 Dec 2026 09:42:14 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Should messaging and internet calling apps verify your identity before use? MeitY\u2019s online safety paper proposes making providers responsible for verification to reduce digital arrest scams.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams/\">Verify users, act on misleading names: What MeitY&#8217;s online safety paper proposes against digital arrest scams</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/",
+        "title": "What could India\u2019s AI regulation look like? Answers from MeitY\u2019s AI consultation paper",
+        "link": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/",
+        "published": "Tue, 29 Dec 2026 08:58:04 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>The MeitY's consultation paper for AI framework has proposed 15 foundational principles to guide future AI legislation and covers evidence-based, adaptive governance, regulatory coordination along with call for setting an AI Safety Institute and AI Safety Fund. </p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/\">What could India&#8217;s AI regulation look like? Answers from MeitY&#8217;s AI consultation paper</a> appeared first on "
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/",
+        "title": "India views gen AI companies as service providers, not intermediaries, says Ashwini Vaishnaw",
+        "link": "https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/",
+        "published": "Tue, 29 Dec 2026 07:25:02 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>Vaishnaw also stated elsewhere that platforms using algorithms to modify, prioritise, or determine user content would lose safe harbour protection.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/\">India views gen AI companies as service providers, not intermediaries, says Ashwini Vaishnaw</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/",
+        "title": "RBI cancels licences of eight NBFCs as digital lending complaints surge",
+        "link": "https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/",
+        "published": "Tue, 29 Dec 2026 06:05:24 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>The RBI cancelled eight NBFC licences for digital lending violations. Which lenders and loan apps were involved? The government\u2019s response leaves these questions unanswered as complaints grow.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/\">RBI cancels licences of eight NBFCs as digital lending complaints surge</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
+    },
+    {
+        "id": "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation/",
+        "title": "No single detection method works in every context: MeitY weighs options for deepfake regulation",
+        "link": "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation/",
+        "published": "Tue, 29 Dec 2026 05:42:12 +0000",
+        "source": "MEDIANAMA",
+        "summary": "<p>While India already mandates labels on AI-generated content, MeitY\u2019s consultation paper leaves open questions about their effectiveness, accountability and the need for additional safeguards.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation/\">No single detection method works in every context: MeitY weighs options for deepfake regulation</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA</a>.</p>"
     }
 ]
