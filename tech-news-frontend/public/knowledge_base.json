@@ -457806,5 +457806,61 @@
         "published": "Fri, 01 Jan 2027 15:28:42 +0000",
         "source": "Inc42 Media",
         "summary": "<img alt=\"NPCI Extends UPI Market Share Cap Deadline Till December 2027\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to&#8230;"
+    },
+    {
+        "id": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "published": "2027-01-01T16:08:31-05:00",
+        "source": "The Verge",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]"
+    },
+    {
+        "id": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+        "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "published": "Fri, 01 Jan 2027 19:01:50 +0000",
+        "source": "Ars Technica",
+        "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+    },
+    {
+        "id": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+        "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+        "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+        "published": "Fri, 01 Jan 2027 22:36:00 +0000",
+        "source": "Engadget - Technology News & Expert Reviews",
+        "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps."
+    },
+    {
+        "id": "https://news.ycombinator.com/item?id=51147014",
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "link": "https://news.ycombinator.com/item?id=51147014",
+        "published": "Fri, 01 Jan 2027 14:12:19 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51147014\">Comments</a>"
+    },
+    {
+        "id": "https://ooopsie.dev/",
+        "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+        "link": "https://ooopsie.dev/",
+        "published": "Fri, 01 Jan 2027 13:29:19 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51146566\">Comments</a>"
+    },
+    {
+        "id": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+        "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "published": "Fri, 01 Jan 2027 20:14:16 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51151577\">Comments</a>"
+    },
+    {
+        "id": "https://arxiv.org/abs/2612.49265",
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "link": "https://arxiv.org/abs/2612.49265",
+        "published": "Fri, 01 Jan 2027 20:54:03 +0000",
+        "source": "Hacker News",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=51152038\">Comments</a>"
     }
 ]
